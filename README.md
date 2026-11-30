@@ -18,5 +18,5 @@ npm run dev
 
 Buka http://localhost:3000
 
-## Catatan
-Dibuat dengan bantuan AI (Google AI Studio) dan terus disempurnakan.
+##Catatan:
+Dibuat oleh Muhammad Akbar Rizky Karunia Wijaya memakai Ai Studio(yang akan terus saya sempurnakan programnya, jika mendapati masalah silahkan buka issue atau kirim pull request)
