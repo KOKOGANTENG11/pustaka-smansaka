@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pustaka SMANSAKA - Peminjaman Buku Online</title>
+    <meta name="description" content="Aplikasi peminjaman buku perpustakaan online SMANSAKA dengan katalog digital, scan ISBN, bukti pinjam, perpanjangan, denda otomatis & cadangan data." />
+    <meta property="og:title" content="Pustaka SMANSAKA - Peminjaman Buku Online" />
+    <meta property="og:description" content="Aplikasi peminjaman buku perpustakaan online SMANSAKA dengan katalog digital, scan ISBN, bukti pinjam, perpanjangan, denda otomatis & cadangan data." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#1E3A8A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Pustaka SMANSAKA" />
+    <link rel="icon" type="image/png" href="/logo-smansaka.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
+    <link rel="preload" as="image" href="/logo-smansaka.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 antialiased font-sans selection:bg-[#1E3A8A] selection:text-white">
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js')
+            .then(function(reg) {
+              console.log('ServiceWorker registered with scope:', reg.scope);
+            })
+            .catch(function(err) {
+              console.warn('ServiceWorker registration skipped or failed:', err);
+            });
+        });
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

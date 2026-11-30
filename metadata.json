@@ -1,0 +1,7 @@
+{
+  "name": "Pustaka SMANSAKA - Peminjaman Buku Online",
+  "description": "Aplikasi peminjaman buku perpustakaan SMA Negeri 1 Karangmojo: katalog digital, scan ISBN, bukti pinjam, perpanjangan, denda otomatis dan backup data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+  </defs>
+  <!-- Background with rounded squircle safe zone -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)" />
+  
+  <!-- Modern POS Cash Register / Store vector -->
+  <g transform="translate(96, 96)" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Store Roof -->
+    <path d="M40 80 L160 20 L280 80" />
+    <path d="M20 80 L300 80" />
+    <!-- Pillars -->
+    <path d="M50 80 L50 240" />
+    <path d="M110 80 L110 240" />
+    <path d="M210 80 L210 240" />
+    <path d="M270 80 L270 240" />
+    <!-- Register Base -->
+    <path d="M20 240 L300 240 L310 290 L10 290 Z" fill="#ffffff" fill-opacity="0.2" />
+    <!-- Barcode lines inside -->
+    <line x1="145" y1="120" x2="145" y2="200" stroke-width="14" />
+    <line x1="165" y1="120" x2="165" y2="200" stroke-width="8" />
+    <line x1="175" y1="120" x2="175" y2="200" stroke-width="16" />
+  </g>
+</svg>

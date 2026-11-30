@@ -1,0 +1,76 @@
+{
+  "id": "/",
+  "name": "Pustaka SMANSAKA - Peminjaman Buku Online",
+  "short_name": "Pustaka",
+  "description": "Aplikasi peminjaman buku perpustakaan online SMANSAKA dengan katalog digital, scan ISBN, bukti pinjam, perpanjangan, denda otomatis & cadangan data.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "window-controls-overlay",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0a0a0a",
+  "theme_color": "#059669",
+  "categories": [
+    "books",
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tampilan Katalog Perpustakaan Desktop"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tampilan Peminjaman Buku Mobile"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Katalog Buku",
+      "short_name": "Katalog",
+      "url": "/",
+      "description": "Buka katalog peminjaman buku online"
+    }
+  ]
+}
