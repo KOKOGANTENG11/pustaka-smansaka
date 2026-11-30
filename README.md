@@ -14,6 +14,7 @@ React 19, TypeScript, Vite, Tailwind CSS, Express
 
 ## Menjalankan
 npm install
+
 npm run dev
 
 Buka http://localhost:3000
